@@ -1,1 +1,24 @@
-Welcome to the FISCO-BCOS wiki!
+# Wiki
+
+欢迎来到FISCO BCOS WIKI专区。
+
+FISCO BCOS平台相关的技术问题，可以到官方技术交流群讨论。
+
+群管理员微信号为：fiscobcosfan
+
+群管理员微信二维码：
+
+![](https://github.com/FISCO-BCOS/FISCO-BCOS/blob/master/doc/FISCO-BCOS.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+
+
