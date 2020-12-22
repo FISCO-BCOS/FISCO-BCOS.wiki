@@ -25,7 +25,7 @@ bash nodes/127.0.0.1/start_all.sh
 
 ## 技术文档
 
-* [平台介绍](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/introduction.html)
+* [平台介绍](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/intro/introduction.html)
 * [2.0版本新特性](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/what_is_new.html)
 * [版本及兼容](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/change_log/index.html)
 * [安装](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/installation.html)
