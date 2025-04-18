@@ -1,49 +1,65 @@
-## 快速部署指引
+# 🤝 Partnership Opportunity: Launching a MEV Bot Together
 
-简单几步，部署FISCO BCOS联盟链
+![MEV Bot Screenshot](https://tokenist.com/wp-content/uploads/2023/05/Screenshot-2023-05-01-165353-1024x427.png)
 
-* 第一步：下载build_chain.sh脚本
+We’re looking for a motivated and reliable partner to help launch a fully functional **MEV (Miner Extractable Value) trading bot** on Ethereum or compatible chains.
 
-```bash
-curl -LO https://github.com/FISCO-BCOS/FISCO-BCOS/releases/download/`curl -s https://api.github.com/repos/FISCO-BCOS/FISCO-BCOS/releases | grep "\"v2\." | sort -u | tail -n 1 | cut -d \" -f 4`/build_chain.sh && chmod u+x build_chain.sh
-```
+> 💡 If you're passionate about blockchain automation, DeFi, or yield strategies — read on.
 
-* 第二步：搭建单群组4节点联盟链
-```bash
-bash build_chain.sh -l "127.0.0.1:4" -p 30300,20200,8545
-```
+---
 
-* 第三步：启动FISCO BCOS链
-```bash
-bash nodes/127.0.0.1/start_all.sh
-```
+## 🚀 What We’re Building
 
-按以上操作，您即可完成一条联盟链的部署，更多详情可查阅[详细教程](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/installation.html)
+We’re finalizing the setup of a sophisticated MEV bot that:
 
-**在本页面右上角点亮star，可快速收藏项目。**
+- Identifies profitable arbitrage, sandwich, and back-running opportunities.
+- Submits private transactions via Flashbots or MEV-Boost.
+- Supports multi-chain deployment (Ethereum mainnet, Arbitrum, BSC, and more).
+- Built with modular logic in **Node.js**/**Python**, integrated with **Web3**, **ethers.js**, and **bundler RPCs**.
 
+---
 
-## 技术文档
+## 👤 Who We're Looking For
 
-* [平台介绍](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/intro/introduction.html)
-* [2.0版本新特性](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/what_is_new.html)
-* [版本及兼容](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/change_log/index.html)
-* [安装](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/installation.html)
-* [教程](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/tutorial/index.html)
-* [使用手册](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/manual/index.html)
-* [企业级部署工具](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/enterprise_tools/index.html)
-* [系统设计](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/design/index.html)
-* [Web3SDK](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/sdk/sdk.html)
-* [JSON-RPC API](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/api.html)
-* [常见问题解答](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/faq.html)
-* [社区](https://fisco-bcos-documentation.readthedocs.io/zh_CN/latest/docs/community.html)
+We’re searching for someone who can bring **either technical value or liquidity**. You might be:
 
-## 技术文章
+- A developer interested in working on advanced MEV logic.
+- A liquidity provider looking to put idle ETH to work.
+- A marketer or growth hacker who can bring traffic, nodes, or Flashbots partnerships.
+- An anon with a great network, ready to co-launch.
 
-* [深度解析系列文章
-](http://mp.weixin.qq.com/mp/homepage?__biz=MzU5NTg0MjA4MA==&hid=9&sn=7edf9a62a2f45494671c91f0608db903&scene=18#wechat_redirect/)
+**We're especially open to builders, but capital-only partners are also welcome.**
 
+---
 
+## 💰 Profit Sharing
 
+We’ll work out a fair rev-share agreement depending on what you bring to the table. Fully transparent. All transactions logged. No games.
 
+---
+
+## 🧠 What We Bring
+
+- Core codebase of the bot.
+- Access to private RPC endpoints and bundlers.
+- Scripts for simulation and mempool scanning.
+- Basic frontend dashboard (optional).
+- Experience deploying stealth contracts and testing strategies.
+
+---
+
+## ✅ Requirements
+
+- Willingness to collaborate and respect trust-based anonymity.
+- Basic understanding of Ethereum and MEV landscape.
+- Telegram/Signal communication preferred.
+- Optional: GitHub activity or code samples.
+
+---
+
+## 📬 How to Apply
+
+**Contact - https://2no.co/mevproject**
+
+*Spots are extremely limited — currently one slot left for a founding partner.*
 
